@@ -1,0 +1,156 @@
+.home-decorations {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.home-decoration-image {
+  position: absolute;
+  overflow: hidden;
+  border: 6px solid rgba(255, 255, 255, 0.95);
+  border-radius: 50%;
+  opacity: 0.14;
+  background: #ffffff;
+  box-shadow: 0 18px 45px rgba(119, 48, 10, 0.16);
+  animation: decoration-float 8s ease-in-out infinite;
+}
+
+.home-decoration-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.decoration-food {
+  top: 15%;
+  left: -44px;
+  width: 135px;
+  height: 135px;
+}
+
+.decoration-room {
+  top: 36%;
+  right: -48px;
+  width: 150px;
+  height: 150px;
+  animation-delay: -2s;
+}
+
+.decoration-tour {
+  top: 58%;
+  left: -52px;
+  width: 145px;
+  height: 145px;
+  animation-delay: -4s;
+}
+
+.decoration-couple {
+  top: 73%;
+  right: -40px;
+  width: 128px;
+  height: 128px;
+  animation-delay: -1s;
+}
+
+.decoration-family {
+  bottom: 3%;
+  left: 5%;
+  width: 115px;
+  height: 115px;
+  animation-delay: -5s;
+}
+
+.home-decoration-dot {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  opacity: 0.28;
+  background: linear-gradient(135deg, #ff3d00, #ff9800, #ffc107);
+  animation: decoration-dot-float 6s ease-in-out infinite;
+}
+
+.decoration-dot-one {
+  top: 22%;
+  right: 8%;
+  width: 13px;
+  height: 13px;
+}
+
+.decoration-dot-two {
+  top: 48%;
+  left: 7%;
+  width: 9px;
+  height: 9px;
+  animation-delay: -2s;
+}
+
+.decoration-dot-three {
+  top: 68%;
+  right: 10%;
+  width: 16px;
+  height: 16px;
+  animation-delay: -4s;
+}
+
+.decoration-dot-four {
+  bottom: 8%;
+  right: 29%;
+  width: 10px;
+  height: 10px;
+  animation-delay: -1s;
+}
+
+@keyframes decoration-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+
+  50% {
+    transform: translateY(-18px) rotate(3deg);
+  }
+}
+
+@keyframes decoration-dot-float {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-17px) scale(1.15);
+  }
+}
+
+@media (max-width: 900px) {
+  .home-decoration-image {
+    opacity: 0.09;
+  }
+
+  .decoration-food,
+  .decoration-room,
+  .decoration-tour {
+    width: 105px;
+    height: 105px;
+  }
+
+  .decoration-couple,
+  .decoration-family {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-decorations {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-decoration-image,
+  .home-decoration-dot {
+    animation: none;
+  }
+}

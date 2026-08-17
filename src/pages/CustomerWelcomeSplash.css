@@ -1,0 +1,266 @@
+/* =========================================================
+   CENTURIA CUSTOMER WELCOME SPLASH
+   1 SECOND — 4 REAL COLOR IMAGES
+   ========================================================= */
+
+.customer-welcome-splash {
+  position: fixed;
+  z-index: 999999;
+  inset: 0;
+
+  overflow: hidden;
+
+  display: grid;
+  place-items: center;
+
+  background: #111111;
+}
+
+/* =========================================================
+   CHANGING IMAGES
+   ========================================================= */
+
+.customer-splash-background {
+  position: absolute;
+  inset: -2%;
+
+  opacity: 0;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transform: scale(1.05);
+
+  transition:
+    opacity 0.18s ease,
+    transform 0.7s ease;
+}
+
+.customer-splash-background.active {
+  opacity: 1;
+
+  transform: scale(1);
+}
+
+/*
+  Neutral black layer only.
+  This preserves the real colors of the resort images.
+*/
+
+.customer-splash-neutral-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.34)
+    );
+}
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.customer-splash-main {
+  position: relative;
+  z-index: 10;
+
+  width: min(850px, calc(100% - 30px));
+
+  text-align: center;
+
+  animation: customerSplashEntrance 0.35s ease both;
+}
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.customer-splash-logo {
+  width: 92px;
+  height: 92px;
+
+  margin: 0 auto 20px;
+
+  overflow: hidden;
+
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 16px 45px rgba(0, 0, 0, 0.38),
+    0 0 0 7px rgba(255, 255, 255, 0.12);
+
+  animation:
+    customerSplashLogo 1s ease;
+}
+
+.customer-splash-logo img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  transform: scale(1.05);
+}
+
+/* =========================================================
+   WELCOME TEXT
+   ========================================================= */
+
+.customer-splash-main h1 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(
+      2.6rem,
+      7vw,
+      5.8rem
+    );
+
+  font-weight: 500;
+
+  line-height: 1.07;
+
+  text-shadow:
+    0 5px 30px rgba(0, 0, 0, 0.75);
+
+  animation:
+    customerWelcomeText 0.55s ease both;
+}
+
+.customer-splash-main h1 strong {
+  color: #ffffff;
+
+  font-weight: 900;
+  font-style: italic;
+
+  text-shadow:
+    0 5px 25px rgba(0, 0, 0, 0.7),
+    0 0 25px rgba(255, 174, 0, 0.2);
+}
+
+/* =========================================================
+   PROGRESS
+   ========================================================= */
+
+.customer-splash-progress {
+  width: 190px;
+  height: 4px;
+
+  margin: 28px auto 0;
+
+  overflow: hidden;
+
+  border-radius: 999px;
+
+  background:
+    rgba(255, 255, 255, 0.28);
+}
+
+.customer-splash-progress span {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ff2741,
+      #ff6b00,
+      #ffae00,
+      #ffffff
+    );
+
+  transform-origin: left center;
+
+  animation:
+    customerSplashProgress 1s linear forwards;
+}
+
+/* =========================================================
+   ANIMATIONS
+   ========================================================= */
+
+@keyframes customerSplashEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes customerWelcomeText {
+  0% {
+    opacity: 0;
+    letter-spacing: 0.04em;
+    transform: scale(0.94);
+  }
+
+  100% {
+    opacity: 1;
+    letter-spacing: 0;
+    transform: scale(1);
+  }
+}
+
+@keyframes customerSplashLogo {
+  0% {
+    opacity: 0;
+    transform:
+      scale(0.6)
+      rotate(-12deg);
+  }
+
+  65% {
+    opacity: 1;
+    transform:
+      scale(1.08)
+      rotate(3deg);
+  }
+
+  100% {
+    transform:
+      scale(1)
+      rotate(0);
+  }
+}
+
+@keyframes customerSplashProgress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .customer-splash-logo {
+    width: 75px;
+    height: 75px;
+  }
+}

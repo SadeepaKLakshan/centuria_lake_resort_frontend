@@ -1,0 +1,152 @@
+.intro-slider,
+.intro-slide {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+}
+
+.intro-slide {
+  display: flex;
+  align-items: center;
+  background-position: center;
+  background-size: cover;
+}
+
+.intro-content {
+  width: min(700px, calc(100% - 40px));
+  margin-left: max(6vw, 20px);
+  color: white;
+}
+
+.intro-icon {
+  width: 62px;
+  height: 62px;
+  margin-bottom: 22px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 20px;
+  color: #6b2100;
+  background: linear-gradient(135deg, #ffe066, #ffb703);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.intro-subtitle {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #ffd76a;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.intro-content h1 {
+  max-width: 680px;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  line-height: 0.96;
+}
+
+.intro-content p {
+  max-width: 610px;
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(1rem, 2vw, 1.16rem);
+  line-height: 1.8;
+}
+
+.intro-button {
+  margin-top: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 999px;
+  padding: 15px 25px;
+  color: #6c1d00;
+  font-weight: 800;
+  background: linear-gradient(135deg, #ffe066, #ffb703);
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.intro-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(255, 183, 3, 0.3);
+}
+
+.intro-progress {
+  position: absolute;
+  right: 6vw;
+  bottom: 50px;
+  left: 6vw;
+  display: flex;
+  gap: 10px;
+}
+
+.intro-progress button {
+  width: 65px;
+  height: 5px;
+  overflow: hidden;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.35);
+  cursor: pointer;
+}
+
+.intro-progress button span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: #ffc107;
+}
+
+.intro-progress button.active span {
+  animation: intro-progress 3.2s linear forwards;
+}
+
+.skip-intro {
+  position: absolute;
+  top: 28px;
+  right: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  padding: 10px 18px;
+  color: white;
+  background: rgba(24, 5, 0, 0.25);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+}
+
+@keyframes intro-progress {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .intro-content {
+    margin: 0 24px;
+  }
+
+  .intro-progress {
+    right: 24px;
+    bottom: 28px;
+    left: 24px;
+  }
+
+  .intro-progress button {
+    flex: 1;
+  }
+
+  .skip-intro {
+    top: 20px;
+    right: 20px;
+  }
+}

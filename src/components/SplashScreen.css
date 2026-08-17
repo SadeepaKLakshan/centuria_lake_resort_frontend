@@ -1,0 +1,114 @@
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: white;
+  background:
+    linear-gradient(rgba(58, 12, 4, 0.24), rgba(58, 12, 4, 0.4)),
+    linear-gradient(135deg, #9d0208, #d00000, #f48c06, #ffba08);
+}
+
+.splash-content {
+  position: relative;
+  z-index: 2;
+  width: min(520px, calc(100% - 40px));
+  text-align: center;
+}
+
+.splash-logo {
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 22px;
+  display: grid;
+  place-items: center;
+  border: 4px solid rgba(255, 255, 255, 0.82);
+  border-radius: 50%;
+  color: #b21f1f;
+  background: white;
+  box-shadow:
+    0 24px 70px rgba(72, 17, 0, 0.35),
+    inset 0 0 0 8px rgba(255, 183, 3, 0.24);
+}
+
+.splash-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.splash-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(3rem, 10vw, 5.4rem);
+  line-height: 0.95;
+}
+
+.splash-content h2 {
+  margin-top: 12px;
+  font-size: clamp(1rem, 4vw, 1.7rem);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.splash-content p {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  letter-spacing: 0.17em;
+}
+
+.splash-loader {
+  width: 230px;
+  height: 6px;
+  margin: 32px auto 0;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.splash-loader span {
+  display: block;
+  width: 50%;
+  height: 100%;
+  border-radius: inherit;
+  background: white;
+  animation: splash-loading 1.3s infinite ease-in-out;
+}
+
+.splash-shape {
+  position: absolute;
+  border-radius: 42% 58% 63% 37%;
+  filter: blur(1px);
+}
+
+.splash-shape-one {
+  top: -80px;
+  right: -70px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 224, 102, 0.2);
+}
+
+.splash-shape-two {
+  bottom: -100px;
+  left: -80px;
+  width: 350px;
+  height: 350px;
+  background: rgba(179, 0, 0, 0.26);
+}
+
+@keyframes splash-loading {
+  0% {
+    transform: translateX(-120%);
+  }
+
+  50% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(230%);
+  }
+}

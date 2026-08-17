@@ -1,0 +1,626 @@
+/* =========================================================
+   CENTURIA LAKE RESORT
+   APP.CSS
+   GLOBAL STYLES
+   ========================================================= */
+
+
+/* =========================================================
+   ROOT
+   ========================================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   GLOBAL RESET
+   ========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 0;
+
+  overflow-x: hidden;
+
+  color: #291913;
+
+  background: #ffffff;
+
+  font-family:
+    "Poppins",
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* =========================================================
+   TYPOGRAPHY
+   ========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+}
+
+p {
+  margin-top: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+a {
+  color: inherit;
+
+  text-decoration: none;
+}
+
+
+/* =========================================================
+   IMAGES
+   ========================================================= */
+
+img {
+  display: block;
+
+  max-width: 100%;
+
+  image-rendering: auto;
+
+  -webkit-user-drag: none;
+
+  user-select: none;
+}
+
+
+/* =========================================================
+   BUTTON RESET
+   ========================================================= */
+
+button {
+  font-family: inherit;
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =========================================================
+   INPUT RESET
+   ========================================================= */
+
+input,
+select,
+textarea {
+  outline: none;
+}
+
+
+/* =========================================================
+   MAIN APP
+   ========================================================= */
+
+.app {
+  width: 100%;
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+
+  background: #ffffff;
+}
+
+
+/* =========================================================
+   COMMON CONTAINER
+   ========================================================= */
+
+.container {
+  width:
+    min(
+      1450px,
+      calc(
+        100% - 70px
+      )
+    );
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* =========================================================
+   COMMON SECTION
+   ========================================================= */
+
+.section {
+  width: 100%;
+
+  padding-top: 60px;
+
+  padding-bottom: 60px;
+}
+
+
+/* =========================================================
+   PRIMARY CENTURIA GRADIENT
+   ========================================================= */
+
+.centuria-gradient {
+  background:
+    linear-gradient(
+      90deg,
+      #ef3428,
+      #ff5f18,
+      #ff9800
+    );
+}
+
+
+/* =========================================================
+   ORANGE TEXT
+   ========================================================= */
+
+.orange-text {
+  color: #ef5723;
+}
+
+
+/* =========================================================
+   GRADIENT TEXT
+   ========================================================= */
+
+.gradient-text {
+  background:
+    linear-gradient(
+      90deg,
+      #ef3428,
+      #ff6417,
+      #ff9c00
+    );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.primary-button {
+  min-height: 46px;
+
+  padding:
+    0 21px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  border: none;
+
+  border-radius: 24px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ef3428,
+      #ff6217,
+      #ff9900
+    );
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 25px
+    rgba(
+      255,
+      85,
+      15,
+      0.2
+    );
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 15px 30px
+    rgba(
+      255,
+      85,
+      15,
+      0.28
+    );
+}
+
+.primary-button:active {
+  transform: scale(0.97);
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+   ========================================================= */
+
+.secondary-button {
+  min-height: 45px;
+
+  padding:
+    0 20px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 7px;
+
+  border:
+    1px solid
+    #ffd0bc;
+
+  border-radius: 24px;
+
+  color: #ef5223;
+
+  background: #ffffff;
+
+  font-weight: 800;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.secondary-button:hover {
+  color: #ffffff;
+
+  border-color: transparent;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ef3428,
+      #ff9700
+    );
+
+  transform:
+    translateY(-2px);
+}
+
+
+/* =========================================================
+   COMMON CARD
+   ========================================================= */
+
+.centuria-card {
+  overflow: hidden;
+
+  border:
+    1px solid
+    #efded5;
+
+  border-radius: 24px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 11px 30px
+    rgba(
+      85,
+      45,
+      20,
+      0.08
+    );
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.centuria-card:hover {
+  transform: translateY(-7px);
+
+  box-shadow:
+    0 23px 48px
+    rgba(
+      85,
+      45,
+      20,
+      0.14
+    );
+}
+
+
+/* =========================================================
+   PAGE ANIMATION
+   ========================================================= */
+
+.page-enter {
+  animation:
+    pageEnter
+    0.55s ease
+    both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0);
+  }
+}
+
+
+/* =========================================================
+   IMAGE FADE
+   ========================================================= */
+
+.image-fade {
+  animation:
+    imageFade
+    0.7s ease
+    both;
+}
+
+@keyframes imageFade {
+  from {
+    opacity: 0.25;
+
+    transform:
+      scale(1.03);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      scale(1);
+  }
+}
+
+
+/* =========================================================
+   FLOAT ANIMATION
+   ========================================================= */
+
+.float-animation {
+  animation:
+    centuriaFloat
+    4s ease-in-out
+    infinite;
+}
+
+@keyframes centuriaFloat {
+  0%,
+  100% {
+    transform:
+      translateY(0);
+  }
+
+  50% {
+    transform:
+      translateY(-7px);
+  }
+}
+
+
+/* =========================================================
+   SOFT PULSE
+   ========================================================= */
+
+.soft-pulse {
+  animation:
+    softPulse
+    2.5s ease-in-out
+    infinite;
+}
+
+@keyframes softPulse {
+  0%,
+  100% {
+    transform:
+      scale(1);
+  }
+
+  50% {
+    transform:
+      scale(1.04);
+  }
+}
+
+
+/* =========================================================
+   TEXT SELECTION
+   ========================================================= */
+
+::selection {
+  color: #ffffff;
+
+  background: #ff5b1b;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+   ========================================================= */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff7f2;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #ef3428,
+      #ff6417,
+      #ff9900
+    );
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background:
+    linear-gradient(
+      180deg,
+      #dc2e24,
+      #f55410,
+      #ed8d00
+    );
+}
+
+
+/* =========================================================
+   FOCUS ACCESSIBILITY
+   ========================================================= */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline:
+    3px solid
+    rgba(
+      255,
+      101,
+      20,
+      0.24
+    );
+
+  outline-offset: 3px;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media
+(max-width: 1000px) {
+
+  .container {
+    width:
+      calc(
+        100% - 40px
+      );
+  }
+
+  .section {
+    padding-top: 45px;
+
+    padding-bottom: 45px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media
+(max-width: 700px) {
+
+  .container {
+    width:
+      calc(
+        100% - 28px
+      );
+  }
+
+  .section {
+    padding-top: 35px;
+
+    padding-bottom: 35px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media
+(max-width: 420px) {
+
+  .container {
+    width:
+      calc(
+        100% - 20px
+      );
+  }
+}

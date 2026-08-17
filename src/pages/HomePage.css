@@ -1,0 +1,109 @@
+/* ==========================
+   HOME PAGE
+========================== */
+
+.home-page{
+    width:100%;
+    overflow-x:hidden;
+    background:#ffffff;
+}
+
+.home-content{
+    width:100%;
+    overflow:visible;
+}
+
+/* Hero */
+
+.hero-section{
+    position:relative;
+    overflow:visible;
+    z-index:1;
+}
+
+/* Booking Bar */
+
+.booking-bar-section{
+    position:relative;
+    margin-top:-70px;
+    z-index:20;
+}
+
+/* Feature cards */
+
+.feature-section{
+    position:relative;
+    margin-top:45px;
+    z-index:10;
+}
+
+/* Sections */
+
+.food-section,
+.room-section,
+.tour-section,
+.offer-section,
+.footer-section{
+    position:relative;
+    overflow:visible;
+}
+
+/* Card Hover */
+
+.feature-card,
+.food-card,
+.room-card,
+.tour-card,
+.offer-card{
+
+    transition:.35s;
+    cursor:pointer;
+}
+
+.feature-card:hover,
+.food-card:hover,
+.room-card:hover,
+.tour-card:hover,
+.offer-card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+    box-shadow:
+    0 25px 55px rgba(0,0,0,.18);
+
+    z-index:10;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.booking-bar-section{
+
+margin-top:-40px;
+
+}
+
+.feature-section{
+
+margin-top:35px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.booking-bar-section{
+
+margin-top:-20px;
+
+}
+
+.feature-section{
+
+margin-top:25px;
+
+}
+
+}

@@ -1,0 +1,161 @@
+/* =========================================================
+   CENTURIA LAKE RESORT
+   FEATURE CARDS
+   ========================================================= */
+
+.feature-section {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  padding: 34px 0 55px;
+  background: #fffaf5;
+}
+
+.feature-container {
+  width: min(1240px, calc(100% - 48px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.feature-card {
+  min-height: 155px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(230, 81, 0, 0.1);
+  border-radius: 18px;
+  padding: 24px 22px;
+  background: #ffffff;
+  box-shadow: 0 13px 35px rgba(85, 31, 6, 0.09);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  border-color: rgba(255, 111, 0, 0.35);
+  transform: translateY(-7px);
+  box-shadow: 0 22px 48px rgba(85, 31, 6, 0.16);
+}
+
+.feature-icon-wrapper {
+  flex: 0 0 auto;
+  width: 66px;
+  height: 66px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #ffffff;
+  box-shadow: 0 12px 28px rgba(230, 70, 20, 0.24);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-icon-wrapper {
+  transform: rotate(-7deg) scale(1.08);
+}
+
+.feature-red {
+  background: linear-gradient(
+    135deg,
+    #d71920 0%,
+    #f33d1d 55%,
+    #ff7a00 100%
+  );
+}
+
+.feature-orange {
+  background: linear-gradient(
+    135deg,
+    #ff6d00 0%,
+    #ff9800 55%,
+    #ffc107 100%
+  );
+}
+
+.feature-card-content {
+  min-width: 0;
+}
+
+.feature-card-content h3 {
+  margin: 0;
+  color: #29150d;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+
+.feature-card-content p {
+  min-height: 44px;
+  margin: 8px 0 0;
+  color: #765d50;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.feature-link {
+  width: fit-content;
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #ed4518;
+  font-size: 0.83rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
+}
+
+.feature-link:hover {
+  gap: 11px;
+  color: #ff8f00;
+}
+
+/* Tablet */
+
+@media (max-width: 1050px) {
+  .feature-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .feature-section {
+    padding: 28px 0 45px;
+  }
+
+  .feature-container {
+    width: min(100% - 28px, 1240px);
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .feature-card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .feature-card-content p {
+    min-height: auto;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 390px) {
+  .feature-card {
+    align-items: flex-start;
+  }
+
+  .feature-icon-wrapper {
+    width: 57px;
+    height: 57px;
+  }
+}
